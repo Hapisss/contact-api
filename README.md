@@ -19,6 +19,14 @@ npx prisma migrate dev --name init
 DATABASE_URL="postgresql://postgres:{{"YOUR_PASSWORD"}}@localhost:5432/contactdb"
 ```
 
+## Endpoint List
+- /contacts GET (get all contacts)
+- /contacts/:id GET (get single contact)
+- /contacts DELETE (delete one contact)
+- /contacts/:id PUT (update contact)
+- /contacts POST (create new contact)
+
+
 ## Running the app
 
 ```bash
